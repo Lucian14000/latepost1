@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>迟信人 / Latepost</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="topbar">
+      <div>
+        <h1>迟信人 / Latepost</h1>
+        <p>第一封信：蓝邮戳</p>
+      </div>
+      <div class="top-actions">
+        <button id="saveBtn" type="button">保存</button>
+        <button id="loadBtn" type="button">读取</button>
+        <button id="restartBtn" type="button">重开</button>
+      </div>
+    </header>
+
+    <main class="main-grid">
+      <section class="map-panel" aria-label="城市地图">
+        <img class="map-bg" src="assets/ui/map_background.jpg" alt="">
+        <svg id="roadsSvg" class="roads-svg" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div id="cityLayer" class="city-layer"></div>
+      </section>
+
+      <section class="side-panel">
+        <img id="illustration" class="illustration" src="assets/events/opening_previous_postman.jpg" alt="">
+        <div class="city-heading">
+          <h2 id="cityName">灰港</h2>
+          <p id="cityTags"></p>
+        </div>
+        <p id="cityDesc" class="city-desc"></p>
+        <article id="eventLog" class="event-log"></article>
+
+        <div class="control-grid">
+          <section class="mini-panel">
+            <h3>线索</h3>
+            <div id="clueList" class="scroll-list"></div>
+          </section>
+          <section class="mini-panel">
+            <h3>行动</h3>
+            <div id="actionList" class="scroll-list button-list"></div>
+          </section>
+          <section class="mini-panel">
+            <h3>道路</h3>
+            <div id="routeList" class="scroll-list button-list"></div>
+          </section>
+          <section class="mini-panel">
+            <h3>宝盒</h3>
+            <div id="boxList" class="scroll-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer id="statsBar" class="stats-bar"></footer>
+  </div>
+
+  <div id="endingOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+    <section class="ending-card">
+      <h2 id="endingTitle"></h2>
+      <img id="endingImage" class="ending-image" src="" alt="">
+      <p id="endingBody"></p>
+      <button id="endingRestartBtn" type="button">重新开始第一封信</button>
+    </section>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
